@@ -1,6 +1,4 @@
-Welcome to the TTC-3600 wiki!
-
-Welcome to the TTC-3600 wiki!
+# Welcome to the TTC-3600 wiki!
 
 The TTC-3600data set is a collection of Turkish news and articles including categorized 3,600 documents from 6 well-known portals in Turkey. The name of the portals are as follows:
 
